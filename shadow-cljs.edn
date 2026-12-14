@@ -1,0 +1,14 @@
+{:deps {:aliases [:cljs]}
+ :builds
+ {:broker {:target :browser
+           :output-dir "resources/public/js/broker"
+           :asset-path "/js/broker"
+           :modules {:broker {:init-fn yyc.broker.main/init}}}
+  :store {:target :browser
+          :output-dir "resources/public/js/store"
+          :asset-path "/js/store"
+          :modules {:store {:init-fn yyc.store.main/init}}}
+  :driver {:target :browser
+           :output-dir "resources/public/js/driver"
+           :asset-path "/js/driver"
+           :modules {:driver {:init-fn yyc.driver.main/init}}}}}

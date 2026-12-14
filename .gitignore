@@ -1,0 +1,11 @@
+.cpcache/
+.shadow-cljs/
+node_modules/
+target/
+out/
+.cache/
+.DS_Store
+*.log
+.env
+.env.*
+!.env.example

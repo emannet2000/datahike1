@@ -1,0 +1,8 @@
+Finishing session…
+
+Create App From Documentation
+> base on the docs create the app
+  The backend is green and the three apps already compile. I'll rebuild the broker bundle after the helper move, then start the server and smoke the login and freight flow.
+
+Resume this session with:
+  grok --resume 01a27400-ffe5-7ee2-8a34-ad3716e8e981

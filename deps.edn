@@ -1,0 +1,19 @@
+{:paths ["src/cljc" "src/clj" "resources"]
+ :deps {org.clojure/clojure {:mvn/version "1.12.3"}
+        org.clojure/data.json {:mvn/version "2.5.1"}
+        io.replikativ/datahike {:mvn/version "0.7.1624"}
+        metosin/reitit-ring {:mvn/version "0.11.0"}
+        ring/ring-core {:mvn/version "1.15.6"}
+        http-kit/http-kit {:mvn/version "2.9.0"}
+        buddy/buddy-sign {:mvn/version "3.6.1-359"}
+        buddy/buddy-hashers {:mvn/version "2.0.167"}}
+ :aliases
+ {:test {:extra-paths ["test/cljc" "test/clj"]
+         :extra-deps {org.clojure/test.check {:mvn/version "1.1.1"}}
+         :main-opts ["-m" "yyc.test.main"]}
+  :run {:main-opts ["-m" "yyc.infrastructure.http.server"]}
+  :cljs {:extra-paths ["src/cljs"]
+         :extra-deps {thheller/shadow-cljs {:mvn/version "3.6.0"}
+                      reagent/reagent {:mvn/version "2.0.1"}
+                      metosin/reitit-frontend {:mvn/version "0.11.0"}}
+         :main-opts ["-m" "shadow.cljs.devtools.cli"]}}}
