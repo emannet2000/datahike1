@@ -9,3 +9,11 @@ out/
 .env
 .env.*
 !.env.example
+
+# Local Datahike database
+.data/
+
+# Editor temporary files
+*.swp
+*.swo
+*~
